@@ -206,7 +206,7 @@ server.registerTool(
       "Classify company websites from their own pages. Give domains (up to 500) and optionally your own phrases. For each domain the actor reads the homepage and up to 5 linked pages (about, products, services, wholesale, manufacturing, industries, pricing) and returns one row: business_model b2b, b2c, both, or unknown with the signals found; is_saas, is_ecommerce, is_agency, is_manufacturer, is_wholesaler, is_distributor, is_marketplace; phrases_matched and phrases_negated; and top_evidence_text with top_evidence_url quoting the page. Rules are deterministic, no language model. Unreachable, blocked, robots.txt disallowed, and empty sites come back free with a row_status saying so. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per domain classified.",
     annotations: {
       title: "Classify company websites",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
