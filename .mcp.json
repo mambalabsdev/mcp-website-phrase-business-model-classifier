@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-website-phrase-business-model-classifier"
+        "@mambalabsdev/mcp-website-phrase-business-model-classifier@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
