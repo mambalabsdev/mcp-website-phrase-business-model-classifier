@@ -4,7 +4,7 @@
 
 <a href="https://mcprush.com/to/website-phrase-business-model-classifier-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/website-phrase-business-model-classifier-mcp/card.svg" alt="Website Phrase Business Model Classifier MCP server" /></a>
 
-An MCP server for the Mamba Labs Website Phrase and Business Model Classifier actor on Apify. Give it company domains. For each one it reads the homepage and up to 5 pages it links to, and returns one row: B2B, B2C, or both; whether the site presents itself as SaaS, an online store, an agency, a manufacturer, a wholesaler, a distributor, or a marketplace; and whether your own phrases appear, with the quoted text and the page as evidence.
+An MCP server for the Mamba Labs Website Phrase and Business Model Classifier actor on Apify. Give it company domains. For each one it reads the homepage and up to 5 pages it links to, and returns one row: B2B, B2C, or both; how it sells (self serve, sales led, or both, from its calls to action); whether the site presents itself as SaaS, an online store, an agency, a manufacturer, a wholesaler, a distributor, or a marketplace; and whether your own phrases appear, with the quoted text and the page as evidence.
 
 ## What's Inside
 
